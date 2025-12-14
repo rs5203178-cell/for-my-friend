@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      color: #fff;
+    }
+
+    .box {
+      max-width: 520px;
+      padding: 30px;
+      animation: fadeIn 1s ease;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 25px;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 1.5;
+      margin-bottom: 30px;
+    }
+
+    button {
+      padding: 14px 34px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      background: #fff;
+      color: #ff4b5c;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background: #ff4b5c;
+      color: #fff;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box" id="content">
+    <h1>come i was waiting for you</h1>
+    <button onclick="page2()">what is missing</button>
+  </div>
+
+  <script>
+    function page2() {
+      document.getElementById("content").innerHTML = `
+        <p>your brain 🤭</p>
+        <button onclick="page3()">punch me</button>
+      `;
+    }
+
+    function page3() {
+      document.getElementById("content").innerHTML = `
+        <p>
+          😄 Don’t worry, smart people forget sometimes<br><br>
+          🧠 Brain loading… 12% complete ⏳<br><br>
+          😂 If cuteness was intelligence, you’d be a genius<br><br>
+          🤭 I searched for your brain… it was busy being cute<br><br>
+          💖 Error 404: Seriousness not found
+        </p>
+        <button onclick="page4()">punch again</button>
+      `;
+    }
+
+    function page4() {
+      document.getElementById("content").innerHTML = `
+        <p>
+          You have the best person in your life 💫<br><br>
+          and that is <b>Maasar</b> 😌❤️<br><br>
+          😎 Lucky you!
+        </p>
+      `;
+    }
+  </script>
+
+</body>
+</html>
